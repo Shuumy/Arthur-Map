@@ -1,0 +1,19 @@
+<svg viewBox="0 0 150 170" xmlns="http://www.w3.org/2000/svg">
+        <!-- Mer Méditerranée fond -->
+        <rect width="150" height="170" fill="#030201"/>
+        <!-- Péninsule italique -->
+        <polygon points="11,49 21,52 46,52 69,54 75,83 95,100 111,143 121,130 142,112 144,103 133,103 125,96 110,83 98,81 92,65 87,55 87,41 75,24 91,23 91,8 81,0 11,0" fill="#1C1208" stroke="#513820" stroke-width="0.9"/>
+        <!-- Sicile -->
+        <polygon points="74,152 87,162 104,162 111,157 104,145 87,144" fill="#1C1208" stroke="#513820" stroke-width="0.9"/>
+        <!-- Sardaigne -->
+        <polygon points="42,106 38,112 40,120 46,124 51,120 50,110" fill="#1C1208" stroke="#513820" stroke-width="0.9"/>
+        <!-- Corse -->
+        <polygon points="62,74 59,80 61,88 67,90 70,85 68,76" fill="#1C1208" stroke="#513820" stroke-width="0.9"/>
+        <!-- Rome dot (lat:41.902 lng:12.496) → x=75 y=83 -->
+        <circle class="inset-dot" data-id="15" cx="75" cy="83" r="5" fill="#D4A820" stroke="#F5D060" stroke-width="1.5" cursor="pointer" style="filter:drop-shadow(0 0 4px #D4A82088)"/>
+        <!-- Légende Rome -->
+        <text x="82" y="80" font-family="Cinzel,serif" font-size="7" fill="#E8C96A" letter-spacing="0.3">Rome</text>
+        <!-- Échelle -->
+        <line x1="10" y1="164" x2="60" y2="164" stroke="#513820" stroke-width="1"/>
+        <text x="12" y="162" font-family="Cinzel,serif" font-size="6" fill="#7A6040">500 km</text>
+      </svg>

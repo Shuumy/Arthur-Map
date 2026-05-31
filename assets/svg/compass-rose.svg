@@ -1,0 +1,42 @@
+<svg viewBox="-60 -62 120 125" xmlns="http://www.w3.org/2000/svg" width="115" height="120">
+      <defs>
+        <filter id="cg" x="-30%" y="-30%" width="160%" height="160%">
+          <feGaussianBlur stdDeviation="2.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+        </filter>
+      </defs>
+      <!-- Outer ring double -->
+      <circle cx="0" cy="0" r="56" fill="none" stroke="#3A2810" stroke-width="0.8" opacity="0.7"/>
+      <circle cx="0" cy="0" r="52" fill="none" stroke="#5A3E14" stroke-width="0.4" stroke-dasharray="3,4" opacity="0.5"/>
+      <!-- 8 half-wind points (short) -->
+      <polygon points="0,-30 -2,-19 0,-16 2,-19" fill="#4A3012" transform="rotate(22.5)"/>
+      <polygon points="0,-30 -2,-19 0,-16 2,-19" fill="#4A3012" transform="rotate(67.5)"/>
+      <polygon points="0,-30 -2,-19 0,-16 2,-19" fill="#4A3012" transform="rotate(112.5)"/>
+      <polygon points="0,-30 -2,-19 0,-16 2,-19" fill="#4A3012" transform="rotate(157.5)"/>
+      <polygon points="0,-30 -2,-19 0,-16 2,-19" fill="#4A3012" transform="rotate(202.5)"/>
+      <polygon points="0,-30 -2,-19 0,-16 2,-19" fill="#4A3012" transform="rotate(247.5)"/>
+      <polygon points="0,-30 -2,-19 0,-16 2,-19" fill="#4A3012" transform="rotate(292.5)"/>
+      <polygon points="0,-30 -2,-19 0,-16 2,-19" fill="#4A3012" transform="rotate(337.5)"/>
+      <!-- Intercardinal (medium) -->
+      <polygon points="0,-42 -3.5,-16 0,-11 3.5,-16" fill="#7A6028" stroke="#5A3E14" stroke-width="0.5" transform="rotate(45)"/>
+      <polygon points="0,-42 -3.5,-16 0,-11 3.5,-16" fill="#241608" stroke="#5A3E14" stroke-width="0.5" transform="rotate(135)"/>
+      <polygon points="0,-42 -3.5,-16 0,-11 3.5,-16" fill="#7A6028" stroke="#5A3E14" stroke-width="0.5" transform="rotate(225)"/>
+      <polygon points="0,-42 -3.5,-16 0,-11 3.5,-16" fill="#241608" stroke="#5A3E14" stroke-width="0.5" transform="rotate(315)"/>
+      <!-- Cardinal — N gold, S dark, E gold, W dark -->
+      <polygon points="0,-56 -5,-17 0,-11 5,-17" fill="#C9A84C" stroke="#8A6020" stroke-width="0.9" filter="url(#cg)"/>
+      <polygon points="0,-56 -5,-17 0,-11 5,-17" fill="#1C1006" stroke="#5A3E14" stroke-width="0.9" transform="rotate(180)"/>
+      <polygon points="0,-56 -5,-17 0,-11 5,-17" fill="#C9A84C" stroke="#8A6020" stroke-width="0.9" transform="rotate(90)"/>
+      <polygon points="0,-56 -5,-17 0,-11 5,-17" fill="#1C1006" stroke="#5A3E14" stroke-width="0.9" transform="rotate(270)"/>
+      <!-- Inner rings -->
+      <circle cx="0" cy="0" r="13" fill="#110803" stroke="#C9A84C" stroke-width="1.5"/>
+      <circle cx="0" cy="0" r="9" fill="#110803" stroke="#5A3E14" stroke-width="0.8"/>
+      <circle cx="0" cy="0" r="5" fill="#C9A84C"/>
+      <!-- N fleur-de-lis ornament -->
+      <path d="M0,-55 Q-3.5,-60 0,-64 Q3.5,-60 0,-55" fill="#C9A84C"/>
+      <path d="M-3,-59 Q-7,-63 -4,-66 Q-1.5,-62 -2,-57" fill="#8A7028"/>
+      <path d="M3,-59 Q7,-63 4,-66 Q1.5,-62 2,-57" fill="#8A7028"/>
+      <!-- Cardinal labels -->
+      <text x="0" y="-37" text-anchor="middle" font-family="Cinzel,serif" font-size="10" fill="#E8C96A" font-weight="700">N</text>
+      <text x="0" y="46" text-anchor="middle" font-family="Cinzel,serif" font-size="9" fill="#5A4020">S</text>
+      <text x="43" y="4" text-anchor="middle" dominant-baseline="middle" font-family="Cinzel,serif" font-size="9" fill="#C9A84C">E</text>
+      <text x="-43" y="4" text-anchor="middle" dominant-baseline="middle" font-family="Cinzel,serif" font-size="9" fill="#5A4020">O</text>
+    </svg>

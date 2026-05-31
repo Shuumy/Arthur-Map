@@ -1,0 +1,15 @@
+<svg viewBox="0 0 150 170" xmlns="http://www.w3.org/2000/svg">
+        <rect width="150" height="170" fill="#030201"/>
+        <!-- Péninsule italique (même projection) -->
+        <polygon points="11,49 21,52 46,52 69,54 75,83 95,100 111,143 121,130 142,112 144,103 133,103 125,96 110,83 98,81 92,65 87,55 87,41 75,24 91,23 91,8 81,0 11,0" fill="#1C1208" stroke="#513820" stroke-width="0.9"/>
+        <!-- Sicile -->
+        <polygon points="74,152 87,162 104,162 111,157 104,145 87,144" fill="#1C1208" stroke="#513820" stroke-width="0.9"/>
+        <!-- Afrique du Nord (bande) -->
+        <rect x="0" y="165" width="150" height="5" fill="#1C1208" stroke="#513820" stroke-width="0.5"/>
+        <!-- Sarras dot (lat:38.110 lng:13.350) → x=85 y=144 — mer entre Sicile et Tunisie -->
+        <circle class="inset-dot" data-id="39" cx="95" cy="150" r="5" fill="#D4AC0D" stroke="#F0D060" stroke-width="1.5" cursor="pointer" style="filter:drop-shadow(0 0 5px #D4AC0D99)"/>
+        <!-- Halo mystique -->
+        <circle cx="95" cy="150" r="9" fill="none" stroke="#D4AC0D44" stroke-width="1" stroke-dasharray="2,2"/>
+        <text x="102" y="147" font-family="Cinzel,serif" font-size="6.5" fill="#F0D060" letter-spacing="0.3" font-style="italic">Sarras</text>
+        <text x="14" y="162" font-family="EB Garamond,serif" font-size="6" fill="#7A6040" font-style="italic">Localisation symbolique</text>
+      </svg>
